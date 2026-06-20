@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vivek Chauhan | Full Stack Developer</title>
+  <meta name="description" content="Vivek Chauhan — Full Stack Developer specializing in the MERN stack, Java &amp; Spring Boot. Portfolio of projects, experience and skills.">
+  <meta name="keywords" content="Vivek Chauhan, Full Stack Developer, MERN Stack Developer, Java Developer, Software Engineer, Portfolio">
+  <meta name="author" content="Vivek Chauhan">
+  <meta name="theme-color" content="#2563EB">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Vivek Chauhan | Full Stack Developer">
+  <meta property="og:description" content="Full Stack Developer specializing in the MERN stack, Java &amp; Spring Boot.">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%232563EB'/%3E%3Ctext x='50' y='68' font-size='52' font-family='monospace' fill='white' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- AOS - Animate On Scroll -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.1/aos.css">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="responsive.css">
+  <link rel="stylesheet" href="animations.css">
+</head>
+<body>
+
+  <!-- ===== Loading Screen ===== -->
+  <div id="loading-screen" aria-hidden="true">
+    <div class="loader-content">
+      <div class="loader-logo"><span>&lt;</span>VC<span>/&gt;</span></div>
+      <div class="loader-bar"><span class="loader-bar-fill"></span></div>
+      <p class="loader-text">Compiling portfolio<span class="loader-dots"><span>.</span><span>.</span><span>.</span></span></p>
+    </div>
+  </div>
+
+  <!-- ===== Scroll Progress Bar ===== -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ===== Navbar ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="nav-logo"><span class="logo-bracket">&lt;</span>Vivek<span class="logo-accent">.dev</span><span class="logo-bracket">/&gt;</span></a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+        <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <a href="./Vivek_Chauhan_Resume.pdf" download class="btn btn-sm btn-primary nav-resume-btn">
+          <i class="fas fa-download"></i> Resume
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== Hero Section ===== -->
+  <header class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-grid"></div>
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="floating-shape shape-1"><i class="fa-brands fa-react"></i></div>
+      <div class="floating-shape shape-2"><i class="fa-brands fa-node-js"></i></div>
+      <div class="floating-shape shape-3"><i class="fa-brands fa-java"></i></div>
+      <div class="floating-shape shape-4"><i class="fa-solid fa-database"></i></div>
+      <div class="floating-shape shape-5"><i class="fa-brands fa-git-alt"></i></div>
+    </div>
+
+    <div class="container hero-container">
+      <div class="hero-content" data-aos="fade-right" data-aos-duration="800">
+        <p class="eyebrow mono-tag"><i class="fa-solid fa-terminal"></i> &lt;Hello World /&gt;</p>
+        <h1 class="hero-title">Hi, I'm <span class="text-gradient">Vivek Chauhan</span></h1>
+         <p class="hero-desc">
+          Final-year Computer Science Engineering student and Full Stack Developer who builds scalable,
+          user-focused web applications across the <strong>MERN stack .</strong>
+          I enjoy turning real-world problems into clean APIs and polished interfaces.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="./Vivek_Chauhan_Resume.pdf" download class="btn btn-primary ripple">
+            <i class="fa-solid fa-download"></i> Download Resume
+          </a>
+          <a href="#projects" class="btn btn-outline ripple">
+            <i class="fa-solid fa-diagram-project"></i> View Projects
+          </a>
+          <a href="#contact" class="btn btn-secondary ripple">
+            <i class="fa-solid fa-handshake"></i> Hire Me
+          </a>
+          <a href="#contact" class="btn btn-ghost ripple">
+            <i class="fa-solid fa-paper-plane"></i> Contact Me
+          </a>
+        </div>
+
+        <div class="hero-socials">
+          <a href="https://github.com/vkchauhan2005" target="_blank" rel="noopener" aria-label="GitHub" class="social-icon">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/vkchauhan2005/" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-icon">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <a href="mailto:vkChauhan2022@gmail.com" aria-label="Email" class="social-icon">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual" data-aos="fade-left" data-aos-duration="800" data-aos-delay="150">
+        <div class="code-window">
+          <div class="code-window-header">
+            <div class="code-window-dots">
+              <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
+            </div>
+            <span class="code-window-title">developer.js</span>
+          </div>
+          <div class="code-window-body">
+            <pre id="codeTyped" class="code-content"></pre>
+          </div>
+        </div>
+        <div class="code-window-glow"></div>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+      <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
+      <span class="scroll-label">Scroll</span>
+    </a>
+  </header>
+
+  <main>
+    <!-- ===== About Section ===== -->
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="eyebrow mono-tag">01. &lt;About /&gt;</span>
+          <h2 class="section-title">Get To Know Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-image" data-aos="fade-right">
+            <div class="about-image-frame">
+              <img src="./profile.jpeg" alt="Portrait of Vivek Chauhan" loading="lazy">
+              <div class="about-image-badge"><i class="fa-solid fa-circle-check"></i> Open to Work</div>
+            </div>
+            <div class="about-image-decor"></div>
+          </div>
+
+          <div class="about-content" data-aos="fade-left">
+            <p>
+              I'm a Computer Science Engineering student at <strong>Don Bosco Institute of Technology, Bengaluru</strong>,
+              currently maintaining a <strong>CGPA of 8.7</strong>. My focus is full stack web development &mdash;
+              building applications across the <strong>MERN stack</strong> (MongoDB, Express.js, React.js, Node.js),
+              along with <strong>Java</strong> and <strong>Spring Boot</strong> on the backend, and designing clean
+              <strong>REST APIs</strong> that connect the two.
+            </p>
+            <p>
+              Across two internships, I've built CRUD-driven features, shipped responsive interfaces, and worked
+              through real production-style debugging &mdash; gaining hands-on exposure to full stack development
+              and collaborative, Git-based workflows. I care about writing code that's both functional and easy to
+              maintain.
+            </p>
+            <p>
+              I'm driven by problem-solving and continuous learning, with a growing foundation in
+              <strong>Data Structures &amp; Algorithms</strong> and <strong>Object-Oriented Programming</strong>.
+              I'm currently open to <strong>Software Engineering</strong>, <strong>Full Stack Developer</strong>, and
+              <strong>MERN Stack Developer</strong> roles where I can keep building scalable web applications.
+            </p>
+
+            <div class="about-stats">
+              <div class="stat-card">
+                <span class="stat-number" data-target="2" data-suffix="+">0</span>
+                <span class="stat-label">Internships</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-number" data-target="2" data-suffix="+">0</span>
+                <span class="stat-label">Major Projects</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-number" data-target="8.7" data-suffix="">0</span>
+                <span class="stat-label">CGPA</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-number" data-target="10" data-suffix="+">0</span>
+                <span class="stat-label">Technologies</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Experience Section ===== -->
+    <section class="experience section dark-section" id="experience">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="eyebrow mono-tag">02. &lt;Experience /&gt;</span>
+          <h2 class="section-title">Where I've Worked</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item" data-aos="fade-up">
+            <div class="timeline-dot"><i class="fa-solid fa-layer-group"></i></div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-card-header">
+                <div>
+                  <h3>MERN Stack Developer Intern</h3>
+                  <p class="timeline-company">Infosys Springboard</p>
+                </div>
+                <span class="timeline-date">Nov 2025 &ndash; Jan 2026</span>
+              </div>
+              <ul class="timeline-list">
+                <li>Developed a platform connecting volunteers with NGOs, improving accessibility and user engagement.</li>
+                <li>Contributed to both frontend UI development and backend logic to deliver a complete web solution.</li>
+                <li>Implemented features that improved user interaction and overall application efficiency.</li>
+                <li>Strengthened problem-solving skills by working through real-world project challenges.</li>
+              </ul>
+              <div class="tag-list">
+                <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+                <span class="tag">React.js</span><span class="tag">Full-Stack Concepts</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-aos="fade-up">
+            <div class="timeline-dot"><i class="fa-solid fa-code"></i></div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-card-header">
+                <div>
+                  <h3>Full Stack Developer Intern</h3>
+                  <p class="timeline-company">Unified Mentor Pvt. Ltd.</p>
+                </div>
+                <span class="timeline-date">Aug 2025 &ndash; Nov 2025</span>
+              </div>
+              <ul class="timeline-list">
+                <li>Developed responsive web applications using React.js, HTML, CSS, and JavaScript.</li>
+                <li>Built REST APIs with Node.js &amp; Express and integrated MongoDB for data persistence.</li>
+                <li>Gained hands-on experience in full stack development workflows and debugging.</li>
+              </ul>
+              <div class="tag-list">
+                <span class="tag">React.js</span><span class="tag">Node.js</span><span class="tag">Express.js</span>
+                <span class="tag">MongoDB</span><span class="tag">Git</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-aos="fade-up">
+            <div class="timeline-dot"><i class="fa-solid fa-chalkboard-user"></i></div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-card-header">
+                <div>
+                  <h3>Hands-on Workshop &mdash; React.js</h3>
+                  <p class="timeline-company">Don Bosco Institute of Technology</p>
+                </div>
+                <span class="timeline-date">Sep 14 &ndash; 18, 2025</span>
+              </div>
+              <ul class="timeline-list">
+                <li>Completed a 5-day hands-on workshop on building web applications using React.js.</li>
+                <li>Developed a basic web application using component-based architecture.</li>
+                <li>Learned core concepts including state management, props, and dynamic UI rendering.</li>
+              </ul>
+              <div class="tag-list">
+                <span class="tag">React.js</span><span class="tag">JavaScript</span><span class="tag">HTML</span><span class="tag">CSS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Education Section ===== -->
+    <section class="education section" id="education">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="eyebrow mono-tag">03. &lt;Education /&gt;</span>
+          <h2 class="section-title">Academic Background</h2>
+        </div>
+
+        <div class="timeline timeline-compact">
+          <div class="timeline-item" data-aos="fade-up">
+            <div class="timeline-dot"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-card-header">
+                <div>
+                  <h3>Bachelor of Engineering &mdash; Computer Science Engineering</h3>
+                  <p class="timeline-company">Don Bosco Institute of Technology</p>
+                </div>
+                <span class="timeline-date">2023 &ndash; 2027 (Expected)</span>
+              </div>
+              <p class="timeline-note"><i class="fa-solid fa-star"></i> CGPA: 8.7 (till 5th Semester)</p>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-aos="fade-up">
+            <div class="timeline-dot"><i class="fa-solid fa-school"></i></div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-card-header">
+                <div>
+                  <h3>12th &mdash; CBSE (Science)</h3>
+                  <p class="timeline-company">St. Xavier's School</p>
+                </div>
+                <span class="timeline-date">2021 &ndash; 2022</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-aos="fade-up">
+            <div class="timeline-dot"><i class="fa-solid fa-school"></i></div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-card-header">
+                <div>
+                  <h3>10th &mdash; CBSE</h3>
+                  <p class="timeline-company">St. Xavier's School</p>
+                </div>
+                <span class="timeline-date">2019 &ndash; 2020</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Skills Section ===== -->
+    <section class="skills section dark-section" id="skills">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="eyebrow mono-tag">04. &lt;Skills /&gt;</span>
+          <h2 class="section-title">What I Work With</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card" data-aos="fade-up">
+            <div class="skill-card-head"><i class="fa-solid fa-laptop-code"></i><h3>Frontend</h3></div>
+            <div class="skill-item" data-level="90"><div class="skill-item-top"><span><i class="fa-brands fa-html5"></i> HTML</span><span class="skill-percent">90%</span></div><div class="skill-bar"><span class="skill-bar-fill"></span></div></div>
+            <div class="skill-item" data-level="85"><div class="skill-item-top"><span><i class="fa-brands fa-css3-alt"></i> CSS</span><span class="skill-percent">85%</span></div><div class="skill-bar"><span class="skill-bar-fill"></span></div></div>
+            <div class="skill-item" data-level="88"><div class="skill-item-top"><span><i class="fa-brands fa-js"></i> JavaScript</span><span class="skill-percent">88%</span></div><div class="skill-bar"><span class="skill-bar-fill"></span></div></div>
+            <div class="skill-item" data-level="82"><div class="skill-item-top"><span><i class="fa-brands fa-react"></i> React</span><span class="skill-percent">82%</span></div><div class="skill-bar"><span class="skill-bar-fill"></span></div></div>
+            <div class="skill-item" data-level="65"><div class="skill-item-top"><span><i class="fa-brands fa-angular"></i> Angular</span><span class="skill-percent">65%</span></div><div class="skill-bar"><span class="skill-bar-fill"></span></div></div>
+          </div>
+
+          <div class="skill-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="skill-card-head"><i class="fa-solid fa-server"></i><h3>Backend</h3></div>
+            <div class="skill-item" data-level="80"><div class="skill-item-top"><span><i class="fa-brands fa-node-js"></i> Node.js</span><span class="skill-percent">80%</span></div><div class="skill-bar"><span class="skill-bar-fill"></span></div></div>
+            <div class="skill-item" data-level="78"><div class="skill-item-top"><span><i class="fa-solid fa-cubes"></i> Express.js</span><span class="skill-percent">78%</span></div><div class="skill-bar"><span class="skill-bar-fill"></span></div></div>
+            <div class="skill-item" data-level="68"><div class="skill-item-top"><span><i class="fa-solid fa-leaf"></i> Spring Boot</span><span class="skill-percent">68%</span></div><div class="skill-bar"><span class="skill-bar-fill"></span></div></div>
+          </div>
+
+          <div class="skill-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="skill-card-head"><i class="fa-solid fa-code"></i><h3>Programming</h3></div>
+            <div class="skill-item" data-level="75"><div class="skill-item-top"><span><i class="fa-brands fa-java"></i> Java</span><span class="skill-percent">75%</span></div><div class="skill-bar"><span class="skill-bar-fill"></span></div></div>
+            <div class="skill-item" data-level="88"><div class="skill-item-top"><span><i class="fa-brands fa-js"></i> JavaScript</span><span class="skill-percent">88%</span></div><div class="skill-bar"><span class="skill-bar-fill"></span></div></div>
+          </div>
+
+          <div class="skill-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="skill-card-head"><i class="fa-solid fa-database"></i><h3>Database</h3></div>
+            <div class="skill-item" data-level="80"><div class="skill-item-top"><span><i class="fa-solid fa-leaf"></i> MongoDB</span><span class="skill-percent">80%</span></div><div class="skill-bar"><span class="skill-bar-fill"></span></div></div>
+            <div class="skill-item" data-level="76"><div class="skill-item-top"><span><i class="fa-solid fa-table"></i> SQL</span><span class="skill-percent">76%</span></div><div class="skill-bar"><span class="skill-bar-fill"></span></div></div>
+          </div>
+
+          <div class="skill-card" data-aos="fade-up" data-aos-delay="400">
+            <div class="skill-card-head"><i class="fa-solid fa-toolbox"></i><h3>Tools</h3></div>
+            <div class="skill-item" data-level="85"><div class="skill-item-top"><span><i class="fa-brands fa-git-alt"></i> Git</span><span class="skill-percent">85%</span></div><div class="skill-bar"><span class="skill-bar-fill"></span></div></div>
+            <div class="skill-item" data-level="80"><div class="skill-item-top"><span><i class="fa-solid fa-paper-plane"></i> Postman</span><span class="skill-percent">80%</span></div><div class="skill-bar"><span class="skill-bar-fill"></span></div></div>
+            <div class="skill-item" data-level="85"><div class="skill-item-top"><span><i class="fa-brands fa-github"></i> GitHub</span><span class="skill-percent">85%</span></div><div class="skill-bar"><span class="skill-bar-fill"></span></div></div>
+          </div>
+
+          <div class="skill-card" data-aos="fade-up" data-aos-delay="500">
+            <div class="skill-card-head"><i class="fa-solid fa-lightbulb"></i><h3>Concepts</h3></div>
+            <div class="skill-item" data-level="75"><div class="skill-item-top"><span><i class="fa-solid fa-diagram-project"></i> DSA</span><span class="skill-percent">75%</span></div><div class="skill-bar"><span class="skill-bar-fill"></span></div></div>
+            <div class="skill-item" data-level="80"><div class="skill-item-top"><span><i class="fa-solid fa-shapes"></i> OOP</span><span class="skill-percent">80%</span></div><div class="skill-bar"><span class="skill-bar-fill"></span></div></div>
+            <div class="skill-item" data-level="83"><div class="skill-item-top"><span><i class="fa-solid fa-plug"></i> REST APIs</span><span class="skill-percent">83%</span></div><div class="skill-bar"><span class="skill-bar-fill"></span></div></div>
+            <div class="skill-item" data-level="83"><div class="skill-item-top"><span><i class="fa-solid fa-arrows-rotate"></i> CRUD</span><span class="skill-percent">83%</span></div><div class="skill-bar"><span class="skill-bar-fill"></span></div></div>
+            <div class="skill-item" data-level="64"><div class="skill-item-top"><span><i class="fa-solid fa-lock"></i> Authentication</span><span class="skill-percent">64%</span></div><div class="skill-bar"><span class="skill-bar-fill"></span></div></div>
+            <div class="skill-item" data-level="87"><div class="skill-item-top"><span><i class="fa-solid fa-mobile-screen"></i> Responsive Design</span><span class="skill-percent">87%</span></div><div class="skill-bar"><span class="skill-bar-fill"></span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Projects Section ===== -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="eyebrow mono-tag">05. &lt;Projects /&gt;</span>
+          <h2 class="section-title">Things I've Built</h2>
+        </div>
+
+        <div class="projects-grid">
+          <div class="project-card" data-aos="fade-up">
+            <div class="project-image">
+              <div class="project-image-placeholder">
+                <i class="fa-solid fa-stethoscope"></i>
+              </div>
+              <div class="project-overlay">
+                <div class="project-overlay-links">
+                  <a href="#" target="_blank" rel="noopener" class="overlay-btn" aria-label="View source on GitHub"><i class="fa-brands fa-github"></i></a>
+                  <a href="#" target="_blank" rel="noopener" class="overlay-btn" aria-label="View live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>Medical Appointment System</h3>
+              <p>A full stack web application for booking and managing medical appointments end-to-end, built on the MERN stack.</p>
+              <ul class="project-features">
+                <li>REST APIs for user, doctor, and appointment management</li>
+                <li>Full CRUD operations integrated across frontend and backend</li>
+                <li>MongoDB-backed data layer for efficient appointment handling</li>
+              </ul>
+              <div class="tag-list">
+                <span class="tag">MongoDB</span><span class="tag">Express.js</span><span class="tag">React.js</span><span class="tag">Node.js</span>
+              </div>
+              <div class="project-buttons">
+                <a href="#" target="_blank" rel="noopener" class="btn btn-sm btn-outline ripple"><i class="fa-brands fa-github"></i> GitHub</a>
+                <a href="#" target="_blank" rel="noopener" class="btn btn-sm btn-primary ripple"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+              </div>
+            </div>
+          </div>
+
+<!-- ===== NGO web site ===== -->
+          <div class="project-card" data-aos="fade-up" data-aos-delay="150">
+            <div class="project-image">
+              <div class="project-image-placeholder">
+                <i class="fa-solid fa-hands-holding-circle"></i>
+              </div>
+              <div class="project-overlay">
+                <div class="project-overlay-links">
+                  <a href="#" target="_blank" rel="noopener" class="overlay-btn" aria-label="View source on GitHub"><i class="fa-brands fa-github"></i></a>
+                  <a href="#" target="_blank" rel="noopener" class="overlay-btn" aria-label="View live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>NGO Website</h3>
+              <p>A full stack platform that connects volunteers with NGOs, enabling real-time collaboration and engagement.</p>
+              <ul class="project-features">
+                <li>REST APIs for user registration and data management</li>
+                <li>Authentication and dynamic UI built with React.js</li>
+                <li>Backend services integrated with the frontend for real-time interaction</li>
+              </ul>
+              <div class="tag-list">
+                <span class="tag">MongoDB</span><span class="tag">Express.js</span><span class="tag">React.js</span><span class="tag">Node.js</span>
+              </div>
+              <div class="project-buttons">
+                <a href="#" target="_blank" rel="noopener" class="btn btn-sm btn-outline ripple"><i class="fa-brands fa-github"></i> GitHub</a>
+                <a href="#" target="_blank" rel="noopener" class="btn btn-sm btn-primary ripple"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+              </div>
+            </div>
+          </div>
+           <!-- =====  tic tac toe ===== -->
+         <div class="project-card" data-aos="fade-up" data-aos-delay="900">
+  <div class="project-image">
+    <div class="project-image-placeholder">
+      <i class="fa-solid fa-gamepad"></i>
+    </div>
+
+    <div class="project-overlay">
+      <div class="project-overlay-links">
+        <a href="#" target="_blank" rel="noopener" class="overlay-btn">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a href="#" target="_blank" rel="noopener" class="overlay-btn">
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="project-content">
+    <h3>Tic Tac Toe Game</h3>
+
+    <p>
+      A responsive web-based implementation of the classic Tic Tac Toe game featuring smooth gameplay, interactive UI, and real-time winner detection.
+    </p>
+
+    <ul class="project-features">
+      <li>Two-player gameplay with turn-based logic</li>
+      <li>Automatic winner and draw detection</li>
+      <li>Restart game functionality with responsive design</li>
+    </ul>
+
+    <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">CSS</span>
+      <span class="tag">JavaScript</span>
+    </div>
+
+    <div class="project-buttons">
+      <a href="#" target="_blank" rel="noopener" class="btn btn-sm btn-outline ripple">
+        <i class="fa-brands fa-github"></i> GitHub
+      </a>
+      <a href="#" target="_blank" rel="noopener" class="btn btn-sm btn-primary ripple">
+        <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- ===== weather===== -->
+             <div class="project-card" data-aos="fade-up" data-aos-delay="450">
+               <div class="project-image">
+                  <div class="project-image-placeholder">
+                   <i class="fa-solid fa-cloud-sun"></i>
+                 </div>
+                </div>
+                <div class="project-content">
+                  <h3>Weather App</h3>
+                  <p>
+                   A real-time weather application that provides current weather conditions,
+                    temperature, humidity, and forecasts using a weather API.
+                  </p>
+                  <ul class="project-features">
+                  <li>Live weather updates using REST API</li>
+                  <li>Search weather by city name</li>
+                  <li>Responsive and user-friendly interface</li>
+                  </ul>
+                  <div class="tag-list">
+                    <span class="tag">HTML</span>
+                    <span class="tag">CSS</span>
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">API</span>
+                  </div>
+                  <div class="project-buttons">
+                    <a href="#" class="btn btn-sm btn-outline ripple"><i class="fa-brands fa-github"></i> GitHub</a>
+                    <a href="#" class="btn btn-sm btn-primary ripple"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                  </div>
+               </div>
+              </div>
+             <!-- ===== count  down===== -->
+              <div class="project-card" data-aos="fade-up" data-aos-delay="600">
+                <div class="project-image">
+                  <div class="project-image-placeholder">
+                    <i class="fa-solid fa-clock"></i>
+                  </div>
+                </div>
+                <div class="project-content">
+                  <h3>Countdown Timer</h3>
+                  <p>
+                    A customizable countdown timer that lets users set a target time and track the remaining duration in real time.
+                  </p>
+                  <ul class="project-features">
+                    <li>Start, pause and reset functionality</li>
+                    <li>Real-time countdown updates</li>
+                    <li>Simple and responsive interface</li>
+                  </ul>
+                  <div class="tag-list">
+                    <span class="tag">HTML</span>
+                    <span class="tag">CSS</span>
+                    <span class="tag">JavaScript</span>
+                  </div>
+                 <div class="project-buttons">
+                    <a href="#" class="btn btn-sm btn-outline ripple"><i class="fa-brands fa-github"></i> GitHub</a>
+                    <a href="#" class="btn btn-sm btn-primary ripple"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                  </div>
+                </div>
+              </div>
+              <!-- ===== Memory card ===== -->
+              <div class="project-card" data-aos="fade-up" data-aos-delay="750">
+                <div class="project-image">
+                  <div class="project-image-placeholder">
+                    <i class="fa-solid fa-brain"></i>
+                  </div>
+                </div>
+                <div class="project-content">
+                  <h3>Memory Card Game</h3>
+                  <p>
+                   An interactive browser game where players match card pairs while improving memory and concentration skills.
+                  </p>
+                  <ul class="project-features">
+                    <li>Card flipping animations</li>
+                    <li>Score and timer tracking</li>
+                    <li>Responsive game interface</li>
+                    </ul>
+                  <div class="tag-list">
+                    <span class="tag">HTML</span>
+                    <span class="tag">CSS</span>
+                    <span class="tag">JavaScript</span>
+                  </div>
+                  <div class="project-buttons">
+                    <a href="#" class="btn btn-sm btn-outline ripple"><i class="fa-brands fa-github"></i> GitHub</a>
+                    <a href="#" class="btn btn-sm btn-primary ripple"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+                  </div>
+                </div>
+              </div>     
+            </div>     
+          </div>
+    </section>
+
+    <!-- ===== Achievements Section ===== -->
+    <section class="achievements section dark-section" id="achievements">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="eyebrow mono-tag">06. &lt;Achievements /&gt;</span>
+          <h2 class="section-title">Milestones So Far</h2>
+        </div>
+
+        <div class="achievements-grid">
+          <div class="achievement-card" data-aos="zoom-in">
+            <i class="fa-solid fa-briefcase"></i>
+            <h3>Infosys Springboard Internship</h3>
+            <p>Hands-on MERN stack development on a real-world NGO platform.</p>
+          </div>
+          <div class="achievement-card" data-aos="zoom-in" data-aos-delay="100">
+            <i class="fa-solid fa-briefcase"></i>
+            <h3>Unified Mentor Internship</h3>
+            <p>Built and debugged full stack applications using React, Node.js &amp; MongoDB.</p>
+          </div>
+          <div class="achievement-card" data-aos="zoom-in" data-aos-delay="200">
+            <i class="fa-solid fa-chalkboard-user"></i>
+            <h3>React.js Workshop</h3>
+            <p>5-day hands-on workshop on component-based architecture and state management.</p>
+          </div>
+          <div class="achievement-card" data-aos="zoom-in" data-aos-delay="300">
+            <i class="fa-solid fa-diagram-project"></i>
+            <h3>Multiple Full Stack Projects</h3>
+            <p>Shipped a Medical Appointment System and an NGO volunteer platform.</p>
+          </div>
+          <div class="achievement-card" data-aos="zoom-in" data-aos-delay="400">
+            <i class="fa-solid fa-brain"></i>
+            <h3>Strong DSA &amp; Problem Solving</h3>
+            <p>Consistent practice in Data Structures, Algorithms &amp; OOP fundamentals.</p>
+          </div>
+          <div class="achievement-card" data-aos="zoom-in" data-aos-delay="500">
+            <i class="fa-solid fa-award"></i>
+            <h3>8.7 CGPA</h3>
+            <p>Maintained a strong academic record through 5 semesters of CSE.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact Section ===== -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="eyebrow mono-tag">07. &lt;Contact /&gt;</span>
+          <h2 class="section-title">Let's Build Together</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info" data-aos="fade-right">
+            <p class="contact-intro">
+              I'm currently open to Software Engineering and Full Stack Developer roles.
+              Feel free to reach out &mdash; I'll get back to you as soon as I can.
+            </p>
+            <a href="mailto:vkChauhan2022@gmail.com" class="contact-item">
+              <span class="contact-icon"><i class="fa-solid fa-envelope"></i></span>
+              <span><strong>Email</strong><br>vkChauhan2022@gmail.com</span>
+            </a>
+            <a href="tel:+916388053543" class="contact-item">
+              <span class="contact-icon"><i class="fa-solid fa-phone"></i></span>
+              <span><strong>Phone</strong><br>+91 6388053543</span>
+            </a>
+            <div class="contact-item">
+              <span class="contact-icon"><i class="fa-solid fa-location-dot"></i></span>
+              <span><strong>Location</strong><br>Bengaluru, Karnataka, India</span>
+            </div>
+            <a href="https://github.com/vkchauhan2005" target="_blank" rel="noopener" class="contact-item">
+              <span class="contact-icon"><i class="fa-brands fa-github"></i></span>
+              <span><strong>GitHub</strong><br>github.com/vkchauhan2005</span>
+            </a>
+            <a href="https://www.linkedin.com/in/vkchauhan2005/" target="_blank" rel="noopener" class="contact-item">
+              <span class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></span>
+              <span><strong>LinkedIn</strong><br>linkedin.com/in/vkchauhan2005</span>
+            </a>
+          </div>
+
+          <form class="contact-form glass-card" id="contactForm" data-aos="fade-left" novalidate>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required>
+              <span class="form-error" id="nameError"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
+              <span class="form-error" id="emailError"></span>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="What's this about?" required>
+              <span class="form-error" id="subjectError"></span>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or role..." required></textarea>
+              <span class="form-error" id="messageError"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block ripple" id="submitBtn">
+              <span class="btn-text"><i class="fa-solid fa-paper-plane"></i> Send Message</span>
+              <span class="btn-loader"></span>
+            </button>
+            <p class="form-success" id="formSuccess"><i class="fa-solid fa-circle-check"></i> Message ready &mdash; opening your email client...</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="nav-logo"><span class="logo-bracket">&lt;</span>Vivek<span class="logo-accent">.dev</span><span class="logo-bracket">/&gt;</span></a>
+        <p>Full Stack Developer building scalable web applications across the MERN stack, Java &amp; Spring Boot.</p>
+        <div class="footer-socials">
+          <a href="https://github.com/vkchauhan2005" target="_blank" rel="noopener" aria-label="GitHub" class="social-icon"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/vkchauhan2005/" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="mailto:vkChauhan2022@gmail.com" aria-label="Email" class="social-icon"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-links">
+        <h4>Get In Touch</h4>
+        <a href="mailto:vkChauhan2022@gmail.com">vkChauhan2022@gmail.com</a>
+        <a href="tel:+916388053543">+91 6388053543</a>
+        <span class="footer-static-text">Bengaluru, Karnataka, India</span>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> Vivek Chauhan. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top ripple" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.1/aos.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.16/typed.min.js"></script>
+  <script src="typing.js"></script>
+  <script src="scroll.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
